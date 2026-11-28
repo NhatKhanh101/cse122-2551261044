@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Di sản Vịnh Hạ Long - Bài 03</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        /* 1. Nền toàn trang chuyển sắc biển & căn giữa khung bài viết */
+        body {
+            margin: 0;
+            padding: 32px 16px;
+            min-height: 100vh;
+            background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+        }
+
+        /* 2. Khung bài viết màu trắng bo góc, đổ bóng */
+        article.bai-viet {
+            width: 100%;
+            max-width: 820px;
+            background-color: rgba(255, 255, 255, 0.95);
+            border-radius: 10px;
+            padding: 28px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+        }
+
+        /* Tiêu đề căn giữa màu xanh biển đậm */
+        .tieu-de {
+            text-align: center;
+            color: #0b3d5c;
+            font-size: 28px;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+        /* 3. Hộp Sapo nền xanh đậm, chữ trắng, in nghiêng, bo góc 6px */
+        p.sapo {
+            background-color: #0b3d5c;
+            color: #FFFFFF;
+            font-style: italic;
+            padding: 14px 18px;
+            border-radius: 6px;
+            line-height: 1.6;
+            margin-top: 0;
+            margin-bottom: 22px;
+        }
+
+        /* Vùng chứa phần thân bài & ảnh nổi */
+        .noi-dung-chinh::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* 5. Ảnh chèn nổi bên phải cạnh hai đoạn thân bài */
+        .anh-vinh {
+            float: right;
+            width: 280px;
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+            margin: 4px 0 14px 18px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        /* 4. Hai đoạn thân bài căn đều hai bên */
+        p.than-bai {
+            text-align: justify;
+            line-height: 1.65;
+            color: #222222;
+            margin-top: 0;
+            margin-bottom: 16px;
+        }
+
+        /* Chữ cái đầu tiên phóng to 3rem, tô đậm màu #0b3d5c */
+        p.than-bai::first-letter {
+            color: #0b3d5c;
+            font-size: 3rem;
+            font-weight: bold;
+            float: left;
+            line-height: 0.85;
+            padding: 0.1rem 0.4rem 0 0;
+        }
+
+        /* Thích ứng màn hình nhỏ */
+        @media (max-width: 600px) {
+            article.bai-viet {
+                padding: 18px;
+            }
+
+            .tieu-de {
+                font-size: 22px;
+            }
+
+            .anh-vinh {
+                float: none;
+                display: block;
+                width: 100%;
+                margin: 0 0 16px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <article class="bai-viet">
+        <h1 class="tieu-de">VỊNH HẠ LONG – KỲ QUAN THIÊN NHIÊN THẾ GIỚI</h1>
+
+        <p class="sapo">
+            Vịnh Hạ Long thuộc tỉnh Quảng Ninh, nổi tiếng với gần 2.000 hòn đảo đá vôi lớn nhỏ, được UNESCO công nhận là Di sản thiên nhiên thế giới.
+        </p>
+
+        <div class="noi-dung-chinh">
+            <img src="Anh/Bai03/vinh-ha-long.jpg" alt="Vịnh Hạ Long" class="anh-vinh">
+
+            <p class="than-bai">
+                Vịnh trải rộng trên vùng biển Đông Bắc, nơi những đảo đá muôn hình dáng nổi trên mặt nước xanh ngọc. Du khách có thể ngủ đêm trên du thuyền, chèo kayak xuyên hang, ngắm bình minh từ đảo Titop hay khám phá hang Sửng Sốt huyền ảo.
+            </p>
+
+            <p class="than-bai">
+                Hải sản Hạ Long phong phú, con người thân thiện, cảnh sắc bốn mùa đều đẹp — đây là điểm đến không thể bỏ lỡ của du khách trong và ngoài nước.
+            </p>
+        </div>
+    </article>
+
+</body>
+</html>
