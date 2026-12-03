@@ -1,0 +1,95 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 32px 16px;
+    min-height: 100vh;
+    background-color: #fdf6f8;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.khung-trang {
+    width: 100%;
+    max-width: 800px;
+    background-color: #ffffff;
+    padding: 28px 32px;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.tieu-de-chinh {
+    color: #C2185B;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 22px 0;
+}
+
+.bocuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.anh-hoa {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+.nhanmuc {
+    background-color: #FFC0CB;
+    color: #000000;
+    font-weight: bold;
+    display: inline-block;
+    padding: 4px 10px;
+    font-size: 16px;
+    margin: 0 0 10px 0;
+}
+
+.dsvuong {
+    list-style-type: square;
+    line-height: 1.9;
+    margin: 0 0 14px 0;
+    padding-left: 22px;
+    color: #222222;
+}
+
+.duong-ke {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 14px 0 18px 0;
+}
+
+.dstron {
+    list-style-type: circle;
+    line-height: 1.9;
+    margin: 0 0 20px 0;
+    padding-left: 22px;
+    color: #222222;
+}
+
+.ban-quyen {
+    color: #0000EE;
+    text-decoration: underline;
+    text-align: center;
+    margin: 16px 0 0 0;
+    font-size: 15px;
+}
+
+@media (max-width: 600px) {
+    .bocuc-2-cot {
+        grid-template-columns: 1fr;
+    }
+
+    .anh-hoa {
+        max-width: 220px;
+        margin: 0 auto;
+    }
+}
