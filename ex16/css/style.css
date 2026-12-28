@@ -1,0 +1,160 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f3ff;
+  min-height: 100vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 40px 16px;
+  color: #1f2937;
+}
+
+/* Khung ứng dụng */
+.ung-dung {
+  width: 100%;
+  max-width: 600px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+/* Thanh tiêu đề */
+header {
+  background-color: #6d28d9;
+  color: #ffffff;
+  padding: 18px 24px;
+}
+
+header h1 {
+  font-size: 24px;
+  margin-bottom: 4px;
+}
+
+header p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+/* Thanh nhập liệu */
+.thanh-nhap {
+  display: flex;
+  gap: 10px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #ede9fe;
+}
+
+.thanh-nhap input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #ddd6fe;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.thanh-nhap input:focus {
+  border-color: #6d28d9;
+}
+
+.thanh-nhap button {
+  background-color: #6d28d9;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.thanh-nhap button:hover {
+  background-color: #5b21b6;
+}
+
+/* Danh sách công việc */
+#danh-sach-viec {
+  list-style: none;
+  padding: 0 24px;
+}
+
+#danh-sach-viec li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px dashed #ede9fe;
+  cursor: pointer;
+}
+
+#danh-sach-viec li:last-child {
+  border-bottom: none;
+}
+
+/* Ô kiểm */
+.o-kiem {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #c4b5fd;
+  border-radius: 5px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.ten-viec {
+  flex: 1;
+  font-size: 15px;
+  word-break: break-word;
+}
+
+/* Trạng thái hoàn thành */
+li.done .o-kiem {
+  background-color: #6d28d9;
+  border-color: #6d28d9;
+}
+
+li.done .o-kiem::after {
+  content: "✓";
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+li.done .ten-viec {
+  text-decoration: line-through;
+  color: #9ca3af;
+}
+
+/* Nút Xoá */
+.nut-xoa {
+  background-color: #fde2e2;
+  color: #b91c1c;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nut-xoa:hover {
+  background-color: #fecaca;
+}
+
+/* Chân danh sách */
+.chan-trang {
+  padding: 14px 24px;
+  background-color: #faf5ff;
+  border-top: 1px solid #ede9fe;
+  font-size: 14px;
+  color: #6b7280;
+}
