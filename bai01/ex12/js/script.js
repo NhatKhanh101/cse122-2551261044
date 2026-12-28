@@ -26,7 +26,7 @@ function dinhDangThu(nam, thang, ngay) {
   const thuStr = formatter.format(dateObj);
   return thuStr.charAt(0).toUpperCase() + thuStr.slice(1);
 }
-
+/*.*/
 function inLich(ngay, thang, nam) {
   const dateCheck = new Date(nam, thang - 1, ngay);
   if (
