@@ -23,7 +23,7 @@ body {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
   text-align: center;
 }
-
+/* Tờ lịch bloc */
 .to-lich {
   border: 1px solid #ccc;
   background-color: #ffffff;
