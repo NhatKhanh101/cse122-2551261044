@@ -1,0 +1,43 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f0f0f0;
+}
+
+.khung-ung-dung {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dong-ho {
+    background-color: #000000;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    padding: 10px 14px;
+}
+
+.dong-ho img {
+    height: 52px;
+    display: block;
+}
+
+.chao {
+    background-color: #FFFFFF;
+    color: #C62828;
+    font-style: italic;
+    font-size: 22px;
+    padding: 10px 24px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}

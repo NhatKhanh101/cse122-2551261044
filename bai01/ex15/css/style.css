@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e2e8f0;
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 16px;
+}
+
+/* Vỏ máy tính */
+.may-tinh {
+  width: 320px;
+  background-color: #111827;
+  border-radius: 16px;
+  padding: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Màn hình số */
+.man-hinh {
+  background-color: #022c22;
+  color: #4ade80;
+  font-family: "Courier New", monospace;
+  text-align: right;
+  border-radius: 10px;
+  padding: 14px 12px;
+  margin-bottom: 16px;
+  overflow: hidden;
+}
+
+.phep-tinh {
+  min-height: 20px;
+  font-size: 14px;
+  opacity: 0.85;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ket-qua {
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Bàn phím 4 cột */
+.luoi-phim {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 9px;
+}
+
+.luoi-phim button {
+  height: 52px;
+  border: none;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.08s ease;
+}
+
+.luoi-phim button:hover {
+  filter: brightness(1.12);
+}
+
+.luoi-phim button:active {
+  transform: scale(0.96);
+}
+
+/* Nhóm màu nút bấm */
+.so {
+  background-color: #25313f;
+}
+
+.op {
+  background-color: #0d6efd;
+}
+
+.bang {
+  background-color: #16a34a;
+}
+
+.xoa {
+  background-color: #dc2626;
+}
+
+.rong {
+  grid-column: span 2;
+}
